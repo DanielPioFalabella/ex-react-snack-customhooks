@@ -1,9 +1,11 @@
 import useSwitch from "./components/UseSwitch"
 import useDate from "./components/UseDate"
+import useCustomPointer from "./components/UseCustomPointer";
 
 const App = () => {
   const {isOn, toggle} = useSwitch();
   const currentDate = useDate();
+  const constumerPointer = useCustomPointer("$")
 
   return(
     <>
@@ -15,6 +17,10 @@ const App = () => {
       <div>
         <p>Data e ora attuali:</p>
         <p>{currentDate.toLocaleString()}</p>
+      </div>
+
+      <div>
+        {constumerPointer}
       </div>
     </>
   )
