@@ -3,9 +3,9 @@ import useDate from "./components/UseDate"
 import useCustomPointer from "./components/UseCustomPointer";
 
 const App = () => {
-  const {isOn, toggle} = useSwitch();
+  const [isOn, toggle] = useSwitch();
   const currentDate = useDate();
-  const constumerPointer = useCustomPointer("$")
+  const Pointer = useCustomPointer("$")
 
   return(
     <>
@@ -19,9 +19,7 @@ const App = () => {
         <p>{currentDate.toLocaleString()}</p>
       </div>
 
-      <div>
-        {constumerPointer}
-      </div>
+      <Pointer />
     </>
   )
 }
